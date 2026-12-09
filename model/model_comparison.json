@@ -49,7 +49,7 @@
           "support": 3000.0
         }
       },
-      "training_seconds": 0.1539,
+      "training_seconds": 0.0671,
       "model_file": "logistic_regression_model.pkl"
     },
     "Random Forest": {
@@ -94,7 +94,7 @@
           "support": 3000.0
         }
       },
-      "training_seconds": 0.9738,
+      "training_seconds": 0.5285,
       "model_file": "random_forest_model.pkl"
     },
     "Gradient Boosting": {
@@ -139,7 +139,7 @@
           "support": 3000.0
         }
       },
-      "training_seconds": 1.8593,
+      "training_seconds": 1.212,
       "model_file": "gradient_boosting_model.pkl"
     },
     "AdaBoost": {
@@ -184,7 +184,7 @@
           "support": 3000.0
         }
       },
-      "training_seconds": 0.7426,
+      "training_seconds": 0.6438,
       "model_file": "adaboost_model.pkl"
     }
   },
